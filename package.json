@@ -96,7 +96,7 @@
     "@vitejs/plugin-react": "^6.1.1",
     "dialkit": "^2.0.2",
     "jsdom": "^31.0.1",
-    "motion": "^14.4.0",
+    "motion": "^15.0.3",
     "playwright-core": "^1.63.0",
     "publint": "^0.3.25",
     "react": "^19.3.0",
